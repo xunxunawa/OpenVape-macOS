@@ -1,5 +1,7 @@
 # OpenVape macOS
 
+真正可注入的macOS Vape
+
 基于 OpenVape v4.21，非 Vape 官方产品。上游项目：[OpenVapeCN/OpenVape](https://github.com/OpenVapeCN/OpenVape)。
 
 提供 Forge 1.8.9 / OptiFine（Java 8）和 Lunar 1.8.9 Forge（Java 17）两版，适用于 Apple Silicon Mac。测试环境为 macOS 26.3.1、Apple M1，已完成主菜单、单人世界及一个多人服务器内的动态注入测试；进入世界后按 RShift 打开 OpenVape。本地配置保存已验证。
